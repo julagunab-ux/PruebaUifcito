@@ -17,3 +17,4 @@ window.addEventListener('mousemove', (e) => {
 });
 
 console.log("Pupilas Activas");
+console.log("¡Hola! Soy un script que hace que las pupilas sigan el cursor del mouse. ¡Disfruta de la experiencia interactiva!");
